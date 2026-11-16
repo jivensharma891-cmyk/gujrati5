@@ -1,0 +1,384 @@
+
+<!-- GUJARATI TRADER LANDING PAGE -->
+<div id="gt-landing">
+
+<style>
+#gt-landing{
+  --gold:#D9AD54;
+  --light:#F5D68F;
+  --bg:#08090C;
+  --card:#121419;
+  --white:#ffffff;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  overflow:hidden;
+  width:100%;
+}
+#gt-landing *{box-sizing:border-box}
+#gt-landing .container{
+  max-width:1100px;
+  margin:auto;
+  padding:0 20px;
+}
+#gt-landing .gold{color:var(--gold)}
+#gt-landing .navbar{
+  padding:18px 0;
+  border-bottom:1px solid #29231A;
+}
+#gt-landing .nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+#gt-landing .brand{
+  font-size:21px;
+  font-weight:900;
+  color:var(--gold);
+  letter-spacing:1px;
+}
+#gt-landing .nav-tag{
+  color:#ddd;
+  font-size:12px;
+  border:1px solid #80632F;
+  padding:8px 12px;
+  border-radius:30px;
+}
+#gt-landing .hero{
+  text-align:center;
+  padding:65px 15px 45px;
+  background:
+  radial-gradient(ellipse at 50% 30%,
+  #29200e 0%,#11100d 35%,#08090c 75%);
+}
+#gt-landing .tag{
+  display:inline-block;
+  color:var(--gold);
+  border:1px solid #85682F;
+  padding:9px 17px;
+  border-radius:30px;
+  font-size:12px;
+  letter-spacing:2px;
+  margin-bottom:20px;
+}
+#gt-landing h1{
+  font-size:clamp(38px,7vw,76px);
+  line-height:1.08;
+  margin:10px 0;
+  font-weight:900;
+  color:#fff;
+}
+#gt-landing h1 span{
+  color:var(--gold);
+}
+#gt-landing .hero p{
+  color:#C1C1C1;
+  font-size:17px;
+  line-height:1.8;
+  max-width:650px;
+  margin:20px auto 25px;
+}
+#gt-landing .hero-img{
+  width:100%;
+  max-width:850px;
+  height:320px;
+  object-fit:cover;
+  border-radius:18px;
+  border:1px solid #715728;
+  margin:20px auto;
+  display:block;
+}
+#gt-landing .btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  background:linear-gradient(135deg,#F7D88D,#B8862D);
+  color:#101010!important;
+  text-decoration:none!important;
+  padding:17px 30px;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:900;
+  box-shadow:0 5px 25px #c49a4140;
+  transition:.3s;
+}
+#gt-landing .btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 30px #c49a4160;
+}
+#gt-landing .section{
+  padding:65px 0;
+}
+#gt-landing .heading{
+  text-align:center;
+  font-size:34px;
+  font-weight:900;
+  margin:0 0 15px;
+}
+#gt-landing .subheading{
+  text-align:center;
+  color:#aaa;
+  line-height:1.7;
+  margin:0 auto 35px;
+  max-width:650px;
+}
+#gt-landing .grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+#gt-landing .feature{
+  background:linear-gradient(145deg,#191a1e,#101114);
+  border:1px solid #332a1b;
+  border-radius:14px;
+  padding:27px 22px;
+  text-align:center;
+}
+#gt-landing .feature-icon{
+  font-size:35px;
+  margin-bottom:15px;
+}
+#gt-landing .feature h3{
+  color:var(--gold);
+  font-size:19px;
+  margin:0 0 12px;
+}
+#gt-landing .feature p{
+  color:#aaa;
+  font-size:14px;
+  line-height:1.8;
+  margin:0;
+}
+#gt-landing .join-section{
+  background:linear-gradient(135deg,#211a0d,#0e0e10);
+  border-top:1px solid #55401e;
+  border-bottom:1px solid #55401e;
+  text-align:center;
+  padding:65px 20px;
+}
+#gt-landing .join-section h2{
+  color:var(--light);
+  font-size:36px;
+  margin:0 0 18px;
+}
+#gt-landing .join-section p{
+  color:#c4c4c4;
+  line-height:1.8;
+  max-width:600px;
+  margin:0 auto 25px;
+}
+#gt-landing .steps{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+#gt-landing .step{
+  padding:23px 15px;
+  background:#151619;
+  border-radius:12px;
+  border:1px solid #30291c;
+  text-align:center;
+}
+#gt-landing .number{
+  background:var(--gold);
+  color:#111;
+  font-weight:900;
+  width:38px;
+  height:38px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  margin:0 auto 14px;
+}
+#gt-landing .step h3{
+  color:#fff;
+  font-size:16px;
+}
+#gt-landing .step p{
+  color:#aaa;
+  font-size:13px;
+  line-height:1.6;
+}
+#gt-landing .footer{
+  text-align:center;
+  padding:35px 15px 85px;
+  color:#888;
+  font-size:12px;
+  line-height:1.8;
+}
+#gt-landing .footer strong{
+  color:var(--gold);
+}
+#gt-landing .sticky{
+  position:fixed;
+  bottom:12px;
+  left:50%;
+  transform:translateX(-50%);
+  width:calc(100% - 30px);
+  max-width:420px;
+  z-index:99999;
+  text-align:center;
+}
+#gt-landing .sticky .btn{width:100%}
+@media(max-width:700px){
+  #gt-landing .hero{padding:45px 12px 35px}
+  #gt-landing .hero-img{height:210px}
+  #gt-landing .grid{grid-template-columns:1fr}
+  #gt-landing .steps{grid-template-columns:1fr}
+  #gt-landing .heading{font-size:28px}
+  #gt-landing .join-section h2{font-size:29px}
+  #gt-landing .section{padding:45px 0}
+  #gt-landing .brand{font-size:17px}
+}
+</style>
+
+<!-- NAVBAR -->
+<div class="navbar">
+ <div class="container nav">
+  <div class="brand">★ GUJARATI TRADER</div>
+  <div class="nav-tag">STOCK MARKET EDUCATION</div>
+ </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+ <div class="container">
+  <div class="tag">WELCOME TO GUJARATI TRADER</div>
+
+  <h1>TRADE SMARTER.<br>
+  <span>LEARN BETTER.</span></h1>
+
+  <p>
+   Explore stock market concepts, technical analysis,
+   market insights and trading education in Gujarati.
+   Start your learning journey with us.
+  </p>
+
+  <img class="hero-img"
+  src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=85"
+  alt="Stock Market Trading Chart">
+
+  <a class="btn" href="https://t.me/YOUR_TELEGRAM_LINK"
+  target="_blank" rel="noopener">
+   ✈ JOIN TELEGRAM CHANNEL
+  </a>
+
+  <p style="font-size:12px;color:#888;margin-top:15px">
+   Free Market Learning • Gujarati Language
+  </p>
+ </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section">
+ <div class="container">
+  <h2 class="heading">WHAT YOU WILL <span class="gold">LEARN</span></h2>
+  <p class="subheading">
+   Build your stock market knowledge with educational
+   content and market analysis.
+  </p>
+
+  <div class="grid">
+
+   <div class="feature">
+    <div class="feature-icon">📊</div>
+    <h3>Technical Analysis</h3>
+    <p>Understand charts, indicators, support,
+    resistance and price action.</p>
+   </div>
+
+   <div class="feature">
+    <div class="feature-icon">📈</div>
+    <h3>Market Insights</h3>
+    <p>Explore educational market updates
+    and important market concepts.</p>
+   </div>
+
+   <div class="feature">
+    <div class="feature-icon">🎯</div>
+    <h3>Trading Knowledge</h3>
+    <p>Learn trading strategies, discipline
+    and risk management concepts.</p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- JOIN TELEGRAM -->
+<section class="join-section">
+ <div class="container">
+  <div class="tag">YOUR TRADING LEARNING JOURNEY</div>
+  <h2>JOIN GUJARATI TRADER</h2>
+
+  <p>
+   Connect with our Telegram community to explore
+   stock market education, trading knowledge
+   and market-related updates.
+  </p>
+
+  <a class="btn" href="https://t.me/YOUR_TELEGRAM_LINK"
+  target="_blank" rel="noopener">
+   ✈ JOIN OUR TELEGRAM NOW
+  </a>
+ </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+ <div class="container">
+  <h2 class="heading">HOW TO <span class="gold">JOIN?</span></h2>
+  <p class="subheading">
+   Start in three simple steps.
+  </p>
+
+  <div class="steps">
+   <div class="step">
+    <div class="number">01</div>
+    <h3>Click Join Button</h3>
+    <p>Tap the Telegram joining button.</p>
+   </div>
+
+   <div class="step">
+    <div class="number">02</div>
+    <h3>Open Telegram</h3>
+    <p>Visit our official Telegram channel.</p>
+   </div>
+
+   <div class="step">
+    <div class="number">03</div>
+    <h3>Join Community</h3>
+    <p>Join and explore educational content.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- DISCLAIMER -->
+<section class="footer">
+ <div class="container">
+  <strong>GUJARATI TRADER</strong>
+  <p>
+   Disclaimer: This channel is intended for educational
+   and informational purposes only. Stock market
+   investments are subject to market risks. No returns
+   or profits are guaranteed. Please consult a SEBI
+   registered investment adviser before making
+   investment decisions. Do your own research.
+  </p>
+  <p>© 2026 Gujarati Trader. All Rights Reserved.</p>
+ </div>
+</section>
+
+<!-- STICKY TELEGRAM BUTTON -->
+<div class="sticky">
+ <a class="btn"
+ href="https://t.me/YOUR_TELEGRAM_LINK"
+ target="_blank" rel="noopener">
+  ✈ JOIN TELEGRAM CHANNEL
+ </a>
+</div>
+
+</div>
